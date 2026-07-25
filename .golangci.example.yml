@@ -1,0 +1,19 @@
+# Enabling ctxsentinel in a golangci-lint run. Requires a golangci-lint binary
+# built with the plugin — see .custom-gcl.example.yml.
+version: "2"
+
+linters:
+  enable:
+    - ctxsentinel
+
+  settings:
+    custom:
+      ctxsentinel:
+        type: module
+        description: context.Context misuse checks
+        settings:
+          # Run everything except one rule. "enable" restricts the run to the
+          # rules named instead; the two are mutually exclusive, and an unknown
+          # rule name is an error rather than a silent no-op.
+          disable:
+            - contexttodo

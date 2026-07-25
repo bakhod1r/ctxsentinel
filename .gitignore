@@ -1,0 +1,33 @@
+# Binaries — anchored so cmd/ctxsentinel/ is not ignored
+/ctxsentinel
+*.so
+/bin/
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test & coverage
+*.test
+*.out
+coverage.*
+/coverage/
+
+# Go tooling
+go.work
+go.work.sum
+vendor/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code — share settings.json, keep local overrides out
+.claude/settings.local.json

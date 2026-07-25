@@ -1,0 +1,15 @@
+# Build a golangci-lint binary with ctxsentinel compiled in:
+#
+#	cp .custom-gcl.example.yml .custom-gcl.yml
+#	golangci-lint custom
+#
+# The resulting ./custom-gcl binary replaces golangci-lint in your workflow.
+version: v2.6.0
+
+name: custom-gcl
+
+destination: ./bin
+
+plugins:
+  - module: github.com/bakhod1r/ctxsentinel
+    version: v0.1.0
