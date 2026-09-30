@@ -55,7 +55,7 @@ func writeModule(t *testing.T, source string) string {
 	t.Helper()
 	dir := t.TempDir()
 	files := map[string]string{
-		"go.mod": "module example.com/sample\n\ngo 1.26\n",
+		"go.mod": "module example.com/sample\n\ngo 1.25\n",
 		"a.go":   source,
 	}
 	for name, content := range files {
